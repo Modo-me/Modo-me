@@ -27,5 +27,5 @@
 
 📖 Blog: <a href="https://modo.org.cn">modo.org.cn</a>
 
-💬 WeChat_ID: <code>Ciallo_is_Ciallo</code>
+💬 WeChat_ID: <code>twilight_modo</code>
 
